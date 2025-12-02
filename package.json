@@ -1,5 +1,5 @@
 {
-  "name": "pushover-mcp",
+  "name": "@iflow-mcp/pushover-mcp",
   "version": "1.0.0",
   "description": "MCP for Pushover.net notifications",
   "author": "Ashik Nesin <mail@ashiknesin.com>",

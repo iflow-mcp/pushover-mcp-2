@@ -29,7 +29,6 @@ export class PushoverMCP {
     this.server = new McpServer({
       name: "pushover",
       version: "1.0.0",
-      description: "MCP for sending Pushover notifications",
     });
   }
 
